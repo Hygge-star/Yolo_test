@@ -1,0 +1,21 @@
+# 模型文件（体积过大，不适合 git 管理）
+*.pt
+*.onnx
+*.engine
+
+# TensorRT 构建日志
+trt_build.log
+pip_log.txt
+
+# 临时/调试文件
+export_*.py
+trt_check.txt
+torch_whl/
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
